@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReelGuard</string>
+    <string name="accessibility_service_label">ReelGuard Reel Detector &amp; Blocker</string>
+    <string name="accessibility_service_description">Detects when you watch Reels, Shorts, or TikToks in social media apps to display a live counter on top, alert you when approaching your daily limit, and block reels on your configured schedule and days.</string>
+</resources>
